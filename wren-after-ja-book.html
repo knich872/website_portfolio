@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WEB予約｜ウレン ファミリークリニック</title>
+<meta name="description" content="当日・翌日の予約をオンラインで。">
+<link rel="alternate" hreflang="en" href="wren-after-book.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lexend@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lexend@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lexend@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zen-kaku-gothic-new@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zen-kaku-gothic-new@5/700.css">
+<link rel="stylesheet" href="wren-after.css">
+</head>
+<body>
+<div class="pf-strip" style="all:initial;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;align-items:center;background:#15171C;color:#C9CCD4;font:13px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;padding:7px 14px;position:relative;z-index:50"><span>ポートフォリオ用のコンセプト作品です（Wren Family Clinicは架空の店舗です）</span><a href="index.html" style="color:#fff;text-decoration:underline">ポートフォリオへ戻る</a><a href="wren-before.html" style="color:#9DB0FF;text-decoration:underline">リニューアル前のサイトを見る</a></div>
+<div class="wrap">
+<header>
+ <a class="logo" href="wren-after-ja.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#DDE8DF"/><path d="M9 23c5-9 14-12 22-8-3 1-5 3-6 6 4 0 6 2 7 4-8 3-17 3-23-2z" fill="#0E4D4F"/><circle cx="26" cy="16" r="1.4" fill="#F2C14E"/></svg><span>ウレン ファミリークリニック<small>二子玉川・内科・小児科</small></span></a>
+ <nav aria-label="メイン"><a href="wren-after-ja-services.html">診療内容</a><a href="wren-after-ja-first-visit.html">初診・費用</a><a href="wren-after-ja-doctors.html">医師・診療時間</a></nav>
+ <a class="lang" href="wren-after-book.html" lang="en">English</a>
+ <a class="btn p" href="wren-after-ja-book.html">WEB予約</a>
+</header>
+</div>
+<div class="wrap ph"><h1>WEB予約</h1><p class="lede">当日・翌日の枠もあり。対面またはビデオ診療。初診の方もご予約いただけます。</p></div>
+<section><div class="wrap bk">
+ <div>
+  <h3 style="font-size:17px;font-weight:500;margin-bottom:10px">受診の理由</h3>
+  <div class="chips" id="rsn" style="margin-bottom:22px"><button class="chip" data-k="sick" aria-pressed="false">体調が悪い</button><button class="chip" data-k="kid" aria-pressed="false">子どもの具合が悪い</button><button class="chip" data-k="vax" aria-pressed="false">予防接種</button><button class="chip" data-k="check" aria-pressed="false">健康診断</button><button class="chip" data-k="cert" aria-pressed="false">診断書</button></div>
+  <div class="seg" role="group" aria-label="診療方法"><button aria-pressed="true" data-m="clinic">対面</button><button aria-pressed="false" data-m="video">ビデオ診療</button></div>
+  <div id="slots"></div>
+ </div>
+ <aside class="sum" aria-live="polite"><h3 style="font-size:19px;font-weight:500">ご予約内容</h3>
+  <dl><dt>理由</dt><dd id="sR">—</dd><dt>方法</dt><dd id="sM"></dd><dt>日時</dt><dd id="sT">—</dd><dt>言語</dt><dd>日本語 <a href="wren-after-book.html" style="font-size:14px">(変更)</a></dd></dl>
+  <button class="btn p" id="go">予約を確定する</button>
+  <p class="done" id="done" hidden>これはポートフォリオ用のコンセプトのため、実際の予約は行われません。実際のサイトでは予約が確定し、問診票が送信されます。</p>
+ </aside>
+</div></section>
+<footer><div class="wrap">
+ <div class="cols">
+  <div><h3>ウレン ファミリークリニック</h3><p>東京都世田谷区玉川3丁目 3F<br>03-0000-2468 (英語・日本語)</p></div>
+  <div><h3>診療</h3><p><a href="wren-after-ja-services.html">診療内容一覧</a><br><a href="wren-after-ja-services.html?who=child">小児科</a><br><a href="wren-after-ja-services.html#vax">予防接種</a></p></div>
+  <div><h3>ご来院</h3><p><a href="wren-after-ja-first-visit.html">初めての方へ</a><br><a href="wren-after-ja-first-visit.html#fees">費用・保険</a><br><a href="wren-after-ja-doctors.html#hours">診療時間・アクセス</a></p></div>
+  <div><h3>夜間・休日</h3><p>夜間の救急相談：#7119（東京消防庁）。緊急時は119番へ。</p></div>
+ </div>
+ <p class="note">ポートフォリオ用のコンセプト作品です。ウレン ファミリークリニックと医師は架空のものです。</p>
+</div></footer>
+<nav class="bar" aria-label="クイックメニュー"><a href="tel:+81300002468">電話</a><a href="wren-after-ja-book.html">WEB予約</a></nav>
+<script>window.WREN={"lang": "ja", "hours": {"1": [[540, 750], [870, 1080]], "2": [[540, 750], [870, 1080]], "3": [[540, 750]], "4": [[540, 750], [870, 1080]], "5": [[540, 750], [870, 1080]], "6": [[540, 750]], "0": []}, "book": "wren-after-ja-book.html"};</script>
+<script src="wren-after.js"></script>
+</body></html>

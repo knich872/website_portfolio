@@ -1,0 +1,33 @@
+
+body{margin:0;font-family:Arial,"MS PGothic",sans-serif;font-size:12px;color:#444;background:#e8f0f8}
+#wrap{width:900px;margin:0 auto;background:#fff;box-shadow:0 0 6px #99a;min-height:100vh}
+a{color:#2a6fa8}
+#hd{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:4px solid #4a90c2}
+.logo{font-size:22px;color:#4a90c2;font-weight:bold;text-decoration:none}
+.logo small{display:block;font-size:10px;color:#888;font-weight:normal}
+.info{text-align:right;font-size:11px}
+.info b{font-size:16px;color:#d33}
+.flags a{display:inline-block;width:22px;height:14px;margin-left:3px;vertical-align:middle;border:1px solid #ccc}
+.f-us{background:linear-gradient(#b22234 0 15%,#fff 15% 30%,#b22234 30% 45%,#fff 45% 60%,#b22234 60% 75%,#fff 75% 90%,#b22234 90%)}
+.f-jp{background:radial-gradient(circle,#bc002d 0 28%,#fff 30%)}
+.webyoyaku{display:inline-block;background:#f39c12;color:#fff;padding:5px 14px;border-radius:12px;font-weight:bold;text-decoration:none;margin-top:4px}
+#gnav{display:flex;background:#4a90c2}
+#gnav a{flex:1;text-align:center;color:#fff;text-decoration:none;padding:8px 0;font-size:12px;border-right:1px solid #6aa6d2}
+#gnav a:hover{background:#3a7fb2}
+.covid{background:#ffefef;border:2px solid #e74c3c;margin:10px 16px;padding:8px;color:#c0392b}
+.hero{margin:0 16px;height:180px;background:linear-gradient(90deg,#bcd9ee,#e6f2fa);display:flex;align-items:center;padding-left:30px;font-size:22px;color:#3a6e93}
+.cols{display:flex;gap:14px;padding:14px 16px}
+.box{flex:1}
+.box h2{font-size:13px;background:#4a90c2;color:#fff;padding:4px 8px;margin:0 0 6px}
+.links ul{columns:2;margin:0;padding-left:16px;line-height:1.9}
+.news p{margin:4px 0;border-bottom:1px dotted #ccc;padding-bottom:4px}
+table.h{border-collapse:collapse;margin:0 16px 14px;width:calc(100% - 32px)}
+table.h td,table.h th{border:1px solid #bcd;padding:4px;text-align:center;font-size:11px}
+table.h th{background:#eef5fb}
+.pg{padding:14px 16px}
+.pg h1{font-size:16px;color:#4a90c2;border-bottom:1px solid #4a90c2;padding-bottom:4px}
+.pg li{margin:6px 0}
+.social{padding:0 16px 10px;font-size:11px;color:#999}
+#ft{background:#4a90c2;color:#fff;padding:8px 16px;font-size:10px}
+.ja{font-family:"MS PGothic","Hiragino Kaku Gothic ProN",sans-serif}
+.ja #hd{border-bottom-color:#2e8b57}.ja #gnav{background:#2e8b57}.ja #gnav a{border-right-color:#4fa877}.ja .box h2{background:#2e8b57}.ja #ft{background:#2e8b57}.ja .logo{color:#2e8b57}
