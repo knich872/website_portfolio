@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyle [Surname] · Website redesigns in Tokyo</title>
+<meta name="claude:search" content="A web designer's portfolio page showing three before-and-after website redesign concepts: a pizzeria, a hot spring inn and a family clinic, all fictional. Visitors drag a slider to compare old and new homepages and read what was fixed. Clean white layout with cobalt accents, like a design studio case-study page.">
+<meta name="description" content="Redesign concepts by Kyle [Surname], a web designer in Tokyo: making websites easy for foreign and Japanese customers alike.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/familjen-grotesk@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/familjen-grotesk@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/familjen-grotesk@5/700.css">
+<style>
+:root{--ink:#15171C;--soft:#5A5F6B;--paper:#F5F6F8;--white:#FFFFFF;--cobalt:#2340D9;--lilac:#E6E4FF;--line:#DADDE3;--red:#C2362B}
+*{box-sizing:border-box;margin:0}
+body{font:18px/1.55 "Familjen Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:16px;flex-wrap:wrap}
+.name{font-weight:700;font-size:19px;text-decoration:none}
+header nav{display:flex;gap:24px;font-size:16px}
+header nav a{text-decoration:none}
+.cta{background:var(--ink);color:#fff;border-radius:999px;padding:10px 20px;text-decoration:none;font-weight:500;font-size:16px}
+.hero{padding:72px 0 64px}
+h1{font-weight:500;font-size:clamp(44px,7vw,92px);line-height:.98;letter-spacing:-.035em;max-width:14ch}
+h1 s{text-decoration-thickness:.07em;text-decoration-color:var(--red);color:var(--soft)}
+.hero p{font-size:21px;color:var(--soft);max-width:46ch;margin-top:26px}
+.honest{display:inline-block;margin-top:22px;background:var(--lilac);color:#1C2A8F;border-radius:8px;padding:8px 14px;font-size:15px}
+.project{padding:72px 0;border-top:1px solid var(--line)}
+.phead{display:grid;grid-template-columns:1fr auto;gap:12px 32px;align-items:end;margin-bottom:28px}
+.kind{font-size:15px;color:var(--soft)}
+h2{font-weight:500;font-size:clamp(32px,4vw,52px);letter-spacing:-.025em;line-height:1.05}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{border:1.5px solid var(--ink);border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:500;font-size:15.5px}
+.links a.after{background:var(--ink);color:#fff}
+.compare{position:relative;border-radius:14px;overflow:hidden;background:#fff;aspect-ratio:16/10;box-shadow:0 1px 0 var(--line),0 20px 50px #15171C14;touch-action:pan-y}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block;user-select:none;-webkit-user-drag:none}
+.compare .aft{clip-path:inset(0 0 0 var(--x,50%))}
+.handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 0 1px #15171C33;pointer-events:none}
+.handle::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 4px 14px #15171C40;background-image:linear-gradient(90deg,transparent 14px,var(--ink) 14px 16px,transparent 16px 30px,var(--ink) 30px 32px,transparent 32px)}
+.tagl,.tagr{position:absolute;top:14px;font-size:14px;font-weight:700;padding:4px 10px;border-radius:6px;pointer-events:none}
+.tagl{left:14px;background:var(--ink);color:#fff}
+.tagr{right:14px;background:var(--cobalt);color:#fff}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.hint{font-size:14px;color:var(--soft);margin-top:10px}
+.detail{display:grid;grid-template-columns:1fr 1fr 300px;gap:40px;margin-top:40px}
+.detail h3{font-size:16px;font-weight:700;margin-bottom:12px}
+.detail ul{list-style:none;padding:0}
+.detail li{padding:9px 0 9px 26px;border-bottom:1px solid var(--line);position:relative;font-size:16.5px}
+.wrong li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:2px;background:var(--red)}
+.fixed li::before{content:"";position:absolute;left:2px;top:13px;width:10px;height:6px;border-left:2px solid var(--cobalt);border-bottom:2px solid var(--cobalt);transform:rotate(-45deg)}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.phones figure{margin:0}
+.phones img{width:100%;aspect-ratio:390/700;object-fit:cover;object-position:top;border-radius:16px;border:6px solid var(--ink);background:#fff;display:block}
+.phones figcaption{font-size:13.5px;color:var(--soft);text-align:center;margin-top:6px}
+.metric{margin-top:18px;background:#fff;border-radius:12px;padding:14px 16px;font-size:15px}
+.metric b{display:block;font-size:15px}
+.metric span{color:var(--soft)}
+.process{padding:80px 0;border-top:1px solid var(--line)}
+.process ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:p;margin-top:32px}
+.process li{counter-increment:p;font-size:16.5px;color:var(--soft)}
+.process li::before{content:counter(p);display:block;font-size:44px;font-weight:500;color:var(--cobalt);line-height:1;margin-bottom:12px}
+.process b{display:block;color:var(--ink);font-size:19px;font-weight:500;margin-bottom:6px}
+.about{padding:80px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p{color:var(--soft);margin-bottom:14px;max-width:52ch}
+.contact{background:var(--ink);color:#fff;padding:72px 0 88px}
+.contact h2{max-width:18ch}
+.contact p{color:#B9BDC8;margin:16px 0 28px;max-width:48ch}
+.contact a.mail{display:inline-block;background:#fff;color:var(--ink);border-radius:999px;padding:14px 26px;font-weight:500;text-decoration:none;font-size:18px}
+.foot{font-size:14px;color:#8D92A0;margin-top:40px}
+@media(max-width:960px){
+ .detail{grid-template-columns:1fr}
+ .phones{max-width:420px}
+ .process ol{grid-template-columns:1fr 1fr}
+ .about{grid-template-columns:1fr}
+ header nav{display:none}
+ .phead{grid-template-columns:1fr}
+}
+@media(max-width:560px){.process ol{grid-template-columns:1fr}.hero{padding:40px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a class="name" href="#">Kyle [Surname]</a>
+ <nav aria-label="Main"><a href="#work">Work</a><a href="#process">How I work</a><a href="#about">About</a></nav>
+ <a class="cta" href="#contact">Get a free site check</a>
+</header>
+<section class="hero">
+ <h1>Websites that make customers <s>work</s> book.</h1>
+ <p>I'm a web designer in Tokyo. I redesign sites for restaurants, hotels and clinics so that every customer, foreign or Japanese, can find the hours, read the menu and book in one tap.</p>
+ <span class="honest">The three projects below are concept redesigns of fictional businesses. The problems in each "before" site are ones I've found on real Tokyo websites.</span>
+</section>
+</div>
+
+<main id="work">
+<article class="project"><div class="wrap">
+ <div class="phead">
+  <div><p class="kind">Restaurant · Kichijoji · concept project</p><h2>Okibi Pizza</h2></div>
+  <div class="links"><a href="okibi-before.html">View before</a><a class="after" href="okibi-after.html">View redesign</a></div>
+ </div>
+ <div class="compare" style="--x:50%">
+  <img src="okibi-before-d.jpg" alt="Before: a dated pizzeria homepage with a scrolling news ticker, tiny text and a PDF menu button">
+  <img class="aft" src="okibi-after-d.jpg" alt="After: a modern homepage with a large headline, open-now status and Book, Takeout and Call buttons">
+  <span class="tagl">Before</span><span class="tagr">After</span><span class="handle"></span>
+  <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, Okibi Pizza">
+ </div>
+ <p class="hint">Drag the slider to compare.</p>
+ <div class="detail">
+  <div class="wrong"><h3>What was wrong</h3><ul>
+   <li>Fixed desktop layout, with zoom blocked on phones</li>
+   <li>Menu only in a 12 MB PDF, with gluten-free hidden inside</li>
+   <li>The English link led back to Japanese pages</li>
+   <li>Three different sets of opening hours</li>
+   <li>Bookings by phone only, 15:00–17:00, and the number couldn't be tapped</li>
+   <li>The sign says 2F, but the door is down the stairs</li>
+   <li>2020 COVID news scrolling across the top, and a dead link</li>
+  </ul></div>
+  <div class="fixed"><h3>What changed</h3><ul>
+   <li>Book, Takeout and Call on the first screen, sticky on phones</li>
+   <li>A live "open now" status, driven by one hours table</li>
+   <li>The menu on the page, with gluten-free and vegan tags</li>
+   <li>A three-step photo route to the door</li>
+   <li>The map pin placed on the stairs, not the office lobby</li>
+  </ul></div>
+  <div>
+   <div class="phones"><figure><img src="okibi-before-m.jpg" alt="Before on a phone: shrunken desktop page"><figcaption>Before</figcaption></figure><figure><img src="okibi-after-m.jpg" alt="After on a phone: readable layout with booking buttons"><figcaption>After</figcaption></figure></div>
+   <p class="metric"><b>Taps to book a table</b><span>Before: a phone call, 2 hours a day. After: 1 tap, any time.</span></p>
+  </div>
+ </div>
+</div></article>
+
+<article class="project"><div class="wrap">
+ <div class="phead">
+  <div><p class="kind">Hot spring inn · Hakone · concept project</p><h2>Sekirei Inn</h2></div>
+  <div class="links"><a href="sekirei-before.html">View before</a><a class="after" href="sekirei-after.html">View redesign</a></div>
+ </div>
+ <div class="compare" style="--x:50%">
+  <img src="sekirei-before-d.jpg" alt="Before: an old inn homepage with a slideshow, side menu and no prices">
+  <img class="aft" src="sekirei-after-d.jpg" alt="After: a calm, misty hero with a booking bar that shows the price instantly">
+  <span class="tagl">Before</span><span class="tagr">After</span><span class="handle"></span>
+  <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, Sekirei Inn">
+ </div>
+ <p class="hint">Drag the slider to compare.</p>
+ <div class="detail">
+  <div class="wrong"><h3>What was wrong</h3><ul>
+   <li>An autoplaying slideshow, with the text baked into the images</li>
+   <li>No prices anywhere: "please call for rates"</li>
+   <li>Booking opened an external site in a pop-up</li>
+   <li>Machine-translated English: "the hot water of the spring which is bath"</li>
+   <li>Bath hours: "please ask at the front desk"</li>
+   <li>Cancellation policy only in a PDF</li>
+   <li>The newest news was from 2019</li>
+  </ul></div>
+  <div class="fixed"><h3>What changed</h3><ul>
+   <li>A booking bar on the first screen that shows the price as you choose</li>
+   <li>Each room with its size, bedding, bath type and price</li>
+   <li>A bath timetable that shows what's open right now</li>
+   <li>A step-by-step route from Shinjuku</li>
+   <li>Check-in, meals and cancellation in plain tables</li>
+  </ul></div>
+  <div>
+   <div class="phones"><figure><img src="sekirei-before-m.jpg" alt="Before on a phone"><figcaption>Before</figcaption></figure><figure><img src="sekirei-after-m.jpg" alt="After on a phone"><figcaption>After</figcaption></figure></div>
+   <p class="metric"><b>Finding the price of a room</b><span>Before: call during office hours. After: shown on the first screen.</span></p>
+  </div>
+ </div>
+</div></article>
+
+<article class="project"><div class="wrap">
+ <div class="phead">
+  <div><p class="kind">Family clinic · Futako-Tamagawa · concept project</p><h2>Wren Family Clinic</h2></div>
+  <div class="links"><a href="wren-before.html">View before</a><a class="after" href="wren-after.html">View redesign</a></div>
+ </div>
+ <div class="compare" style="--x:50%">
+  <img src="wren-before-d.jpg" alt="Before: a clinic page with a red COVID notice and a long list of links">
+  <img class="aft" src="wren-after-d.jpg" alt="After: a clinic page asking 'What do you need today?' with an open-now panel">
+  <span class="tagl">Before</span><span class="tagr">After</span><span class="handle"></span>
+  <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after, Wren Family Clinic">
+ </div>
+ <p class="hint">Drag the slider to compare.</p>
+ <div class="detail">
+  <div class="wrong"><h3>What was wrong</h3><ul>
+   <li>Three different sets of hours and two phone numbers</li>
+   <li>The only booking button on the English page said 「WEB予約」</li>
+   <li>22 unsorted links, including "i-appointment" and "i-help"</li>
+   <li>Typos: "Ful vaccination", "We serves", "Inquiry form is hire"</li>
+   <li>A 2020 PCR-test notice at the top of the page</li>
+   <li>Zoom blocked on phones</li>
+   <li>No information on fees or insurance</li>
+  </ul></div>
+  <div class="fixed"><h3>What changed</h3><ul>
+   <li>A "What do you need today?" chooser that leads to the right booking</li>
+   <li>Open status, today's hours, phone and address in one panel</li>
+   <li>One hours table</li>
+   <li>A four-step guide to the first visit</li>
+   <li>Plain fees and insurance, and an introduction to the doctor</li>
+  </ul></div>
+  <div>
+   <div class="phones"><figure><img src="wren-before-m.jpg" alt="Before on a phone"><figcaption>Before</figcaption></figure><figure><img src="wren-after-m.jpg" alt="After on a phone"><figcaption>After</figcaption></figure></div>
+   <p class="metric"><b>Booking in English</b><span>Before: a Japanese-only button. After: "Book in English" on every screen.</span></p>
+  </div>
+ </div>
+</div></article>
+</main>
+
+<div class="wrap">
+<section class="process" id="process">
+ <h2>How I work</h2>
+ <ol>
+  <li><b>Free site check</b>I go through your site on a phone, as your customers do, and list every problem I find.</li>
+  <li><b>A concept you can tap</b>A working redesign of your homepage, so you can try it before you decide anything.</li>
+  <li><b>Three options</b>A quick fix, a new homepage, or a full renewal. Fixed prices, in writing.</li>
+  <li><b>Build and hand over</b>I build on a platform you can edit yourself, and show your staff how to update it.</li>
+ </ol>
+</section>
+<section class="about" id="about">
+ <h2>About me</h2>
+ <div>
+  <p>I'm Kyle, an American web designer living in Tokyo. I trained at a web development bootcamp in 2023 and now focus on sites for local businesses with foreign customers.</p>
+  <p>I see these sites the way your foreign customers do. I've walked into the wrong lobby looking for a restaurant, and tried to book a doctor through a button I couldn't read. Those are the problems I fix first.</p>
+  <p>[Add a photo, your languages, and the PIZZAKAYA concept if Derek agrees.]</p>
+ </div>
+</section>
+</div>
+
+<section class="contact" id="contact"><div class="wrap">
+ <h2>Want to know what your site looks like to a first-time customer?</h2>
+ <p>Send me your website address. I'll send back a free list of the problems I find, in English or Japanese.</p>
+ <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+ <p class="foot">© 2027 Kyle [Surname]. All projects shown are concepts for fictional businesses.</p>
+</div></section>
+
+<script>
+document.querySelectorAll('.compare').forEach(function(c){
+ var r=c.querySelector('input');
+ function u(){c.style.setProperty('--x',r.value+'%')}
+ r.addEventListener('input',u);u();
+});
+</script>
+</body>
+</html>

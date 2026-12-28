@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sekirei Inn · Hot spring inn in Miyanoshita, Hakone</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/shippori-mincho@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/shippori-mincho@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zen-kaku-gothic-new@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zen-kaku-gothic-new@5/700.css">
+<style>
+:root{--cedar:#2F3D33;--moss:#55684F;--steam:#EEF1EE;--hinoki:#D8B98A;--amber:#B97A1E;--ink:#1B211D;--soft:#5C665F;--line:#D6DCD6;--paper:#FAFBF9}
+*{box-sizing:border-box;margin:0}
+body{font:16.5px/1.75 "Zen Kaku Gothic New",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.hero{position:relative;color:#fff;background:
+ radial-gradient(120% 70% at 70% 110%,#C8D3C9 0%,transparent 55%),
+ radial-gradient(80% 60% at 15% 0%,#46594A 0%,transparent 70%),
+ linear-gradient(180deg,#2A372E 0%,#3E5243 60%,#6F8670 100%)}
+.steam{position:absolute;inset:0;pointer-events:none;opacity:.5}
+header{position:relative;display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:16px;flex-wrap:wrap}
+.logo{font-family:"Shippori Mincho",serif;font-weight:700;font-size:26px;text-decoration:none;letter-spacing:.04em}
+.logo span{font-size:15px;font-weight:500;margin-left:10px;opacity:.8}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;opacity:.9}
+.lang{font-size:14px;border:1px solid #ffffff70;border-radius:999px;padding:3px 12px;text-decoration:none}
+.hcopy{position:relative;padding:72px 0 40px;max-width:760px}
+.vert{position:absolute;right:24px;top:120px;writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-size:22px;letter-spacing:.3em;opacity:.75}
+h1{font-family:"Shippori Mincho",serif;font-weight:500;font-size:clamp(40px,6vw,76px);line-height:1.1;letter-spacing:.01em}
+.hcopy p{font-size:18px;opacity:.88;margin-top:18px;max-width:46ch}
+form.book{position:relative;background:#fff;color:var(--ink);border-radius:14px;display:grid;grid-template-columns:1.2fr .8fr .8fr 1.2fr;gap:0;margin-bottom:-56px;box-shadow:0 20px 40px #1b211d30}
+form.book label{display:block;padding:16px 20px;border-right:1px solid var(--line);font-size:13px;color:var(--soft)}
+form.book input,form.book select{display:block;width:100%;border:0;font:inherit;font-size:17px;color:var(--ink);background:none;padding:4px 0 0}
+.quote{padding:14px 20px;display:flex;flex-direction:column;justify-content:center;background:var(--cedar);color:#fff;border-radius:0 14px 14px 0}
+.quote small{opacity:.75;font-size:12.5px}
+.quote b{font-family:"Shippori Mincho",serif;font-size:24px}
+.quote button{margin-top:6px;font:inherit;font-weight:700;background:var(--hinoki);color:var(--ink);border:0;border-radius:8px;padding:9px;cursor:pointer}
+.spacer{height:110px}
+section{padding:72px 0}
+h2{font-family:"Shippori Mincho",serif;font-weight:500;font-size:clamp(30px,3.6vw,44px);line-height:1.2;margin-bottom:10px}
+.lede{color:var(--soft);max-width:58ch;margin-bottom:34px}
+.rooms{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.room .ph{aspect-ratio:4/5;border-radius:10px;background:linear-gradient(160deg,#C9B48E,#8F7A55);display:grid;place-items:end start;padding:14px;color:#fff;font-size:13px}
+.room h3{font-family:"Shippori Mincho",serif;font-weight:700;font-size:20px;margin:14px 0 4px}
+.room dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:14px;color:var(--soft)}
+.room .from{margin-top:8px;font-weight:700}
+.bath{background:var(--steam)}
+.tl{position:relative;margin-top:10px}
+.axis{display:grid;grid-template-columns:repeat(24,1fr);font-size:12px;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:4px}
+.axis span:nth-child(odd){visibility:hidden}
+.axis span{transform:translateX(-50%)}
+.row{display:grid;grid-template-columns:180px 1fr;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.track{position:relative;height:22px;background:#fff;border-radius:6px}
+.seg{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--moss)}
+.seg.p{background:var(--amber)}
+.now{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--ink)}
+.legend{font-size:14px;color:var(--soft);margin-top:12px}
+.go{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;padding:0;counter-reset:g}
+.go li{counter-increment:g;border-top:2px solid var(--cedar);padding-top:16px}
+.go b{display:block;font-family:"Shippori Mincho",serif;font-size:20px;margin-bottom:4px}
+.go b::before{content:counter(g) "  ";color:var(--amber)}
+.go p{color:var(--soft);font-size:15px}
+.pol{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+td{padding:10px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right}
+footer{background:var(--ink);color:#C9CFC9;padding:44px 0 100px;font-size:15px}
+footer .note{font-size:13px;opacity:.7;margin-top:20px}
+.bar{position:fixed;bottom:0;left:0;right:0;display:none;z-index:5}
+.bar a{flex:1;text-align:center;padding:14px;font-weight:700;text-decoration:none;background:var(--cedar);color:#fff}
+.bar a+a{background:var(--hinoki);color:var(--ink)}
+@media(max-width:900px){
+ form.book{grid-template-columns:1fr 1fr}
+ form.book label:nth-child(2){border-right:0}
+ .quote{grid-column:1/-1;border-radius:0 0 14px 14px}
+ .rooms{grid-template-columns:1fr 1fr}
+ .go,.pol{grid-template-columns:1fr}
+ .row{grid-template-columns:1fr}
+ .row[aria-hidden] span:first-child{display:none}
+ nav,.vert{display:none}
+ .bar{display:flex}
+ .spacer{height:90px}
+}
+</style>
+</head>
+<body>
+<div class="hero">
+ <svg class="steam" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.2"><path d="M180 600c40-90-60-160 0-260s-40-150 10-240"/><path d="M620 600c30-80-50-140 0-230s-30-140 20-220"/><path d="M980 600c40-100-50-150 10-250"/></g></svg>
+ <div class="wrap">
+  <header>
+   <a class="logo" href="#">Sekirei Inn<span>宿 鶺鴒</span></a>
+   <nav aria-label="Main"><a href="#rooms">Rooms</a><a href="#baths">Hot springs</a><a href="#getting-here">Getting here</a><a href="#policies">Policies</a></nav>
+   <a class="lang" href="#" lang="ja">日本語</a>
+  </header>
+  <div class="vert" lang="ja">源泉かけ流しの宿</div>
+  <div class="hcopy">
+   <h1>Eight rooms, one hot spring, and the quiet of Miyanoshita.</h1>
+   <p>A family-run onsen inn in Hakone since 2008. Natural spring water flows straight into every bath. Dinner and breakfast are served in your room.</p>
+  </div>
+  <form class="book" onsubmit="return false" aria-label="Check availability">
+   <label>Check-in<input type="date" id="ci"></label>
+   <label>Nights<select id="ni"><option>1</option><option>2</option><option>3</option></select></label>
+   <label>Guests<select id="gu"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+   <div class="quote" aria-live="polite"><small id="qs">2 guests · 1 night · dinner &amp; breakfast</small><b id="qp">¥64,000</b><button>Check availability</button></div>
+  </form>
+ </div>
+</div>
+<div class="spacer"></div>
+
+<section id="rooms"><div class="wrap">
+ <h2>Rooms</h2>
+ <p class="lede">Prices are per room per night, for two guests, with kaiseki dinner and breakfast. Taxes included. The hot spring tax of ¥150 per person is paid at the inn.</p>
+ <div class="rooms">
+  <article class="room"><div class="ph">Room photo</div><h3>Garden room</h3><dl><dt>Size</dt><dd>10 tatami + sitting area</dd><dt>Sleeps</dt><dd>2–4, futon</dd><dt>Bath</dt><dd>Shared baths</dd></dl><p class="from">From ¥64,000</p></article>
+  <article class="room"><div class="ph">Room photo</div><h3>Valley room</h3><dl><dt>Size</dt><dd>8 tatami, valley view</dd><dt>Sleeps</dt><dd>2–3, futon</dd><dt>Bath</dt><dd>Shared baths</dd></dl><p class="from">From ¥58,000</p></article>
+  <article class="room"><div class="ph">Room photo</div><h3>Room with open-air bath</h3><dl><dt>Size</dt><dd>12 tatami + cypress bath</dd><dt>Sleeps</dt><dd>2–4, futon</dd><dt>Bath</dt><dd>Private outdoor bath</dd></dl><p class="from">From ¥92,000</p></article>
+  <article class="room"><div class="ph">Room photo</div><h3>Japanese-Western room</h3><dl><dt>Size</dt><dd>8 tatami + twin beds</dd><dt>Sleeps</dt><dd>2–3, beds</dd><dt>Bath</dt><dd>Shared baths</dd></dl><p class="from">From ¥70,000</p></article>
+ </div>
+</div></section>
+
+<section id="baths" class="bath"><div class="wrap">
+ <h2>When the baths are open</h2>
+ <p class="lede">The large bath switches between men and women each night. The private bath is free to reserve at check-in, 45 minutes at a time.</p>
+ <div class="tl" id="tl">
+  <div class="row" style="border:0;padding:0" aria-hidden="true"><span></span><div class="axis"></div></div>
+  <div class="row"><b>Large bath</b><div class="track" data-s="15,24|6,10"></div></div>
+  <div class="row"><b>Outdoor bath</b><div class="track" data-s="15,23|6,9"></div></div>
+  <div class="row"><b>Private bath</b><div class="track" data-s="15,23" data-p="1"></div></div>
+ </div>
+ <p class="legend">Green: open to all guests. Amber: by reservation. The black line shows the time now in Hakone.</p>
+</div></section>
+
+<section id="getting-here"><div class="wrap">
+ <h2>Getting here from Tokyo</h2>
+ <p class="lede">About 2 hours from Shinjuku, no car needed.</p>
+ <ol class="go">
+  <li><b>Romancecar to Hakone-Yumoto</b><p>Odakyu Limited Express from Shinjuku, about 85 minutes. Reserve seats in advance.</p></li>
+  <li><b>Hakone Tozan Railway to Miyanoshita</b><p>The mountain train, about 25 minutes. Sit on the right side for the valley views.</p></li>
+  <li><b>Walk 8 minutes uphill</b><p>Or call us from the station and we'll come down for your luggage. Taxis wait outside.</p></li>
+ </ol>
+</div></section>
+
+<section id="policies" style="padding-top:0"><div class="wrap pol">
+ <div>
+  <h2>Check-in and meals</h2>
+  <table>
+   <tr><td>Check-in</td><td>15:00–18:00</td></tr>
+   <tr><td>Check-out</td><td>by 10:00</td></tr>
+   <tr><td>Dinner, in your room</td><td>18:00 or 19:30</td></tr>
+   <tr><td>Breakfast</td><td>7:30 or 8:30</td></tr>
+  </table>
+ </div>
+ <div>
+  <h2>Cancellation</h2>
+  <table>
+   <tr><td>8 days or more before</td><td>Free</td></tr>
+   <tr><td>2–7 days before</td><td>30%</td></tr>
+   <tr><td>The day before</td><td>50%</td></tr>
+   <tr><td>On the day or no-show</td><td>100%</td></tr>
+  </table>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <p>Sekirei Inn · Miyanoshita, Hakone, Kanagawa · +81-460-00-5678 · Front desk 8:00–21:00</p>
+ <p class="note">Portfolio concept. Sekirei Inn is a fictional business created to show a redesign. Prices are examples.</p>
+</div></footer>
+<nav class="bar" aria-label="Quick actions"><a href="tel:+81460005678">Call</a><a href="#">Check availability</a></nav>
+<script>
+(function(){
+ var rate=32000,ci=document.getElementById('ci'),ni=document.getElementById('ni'),gu=document.getElementById('gu');
+ var t=new Date(Date.now()+14*864e5);ci.valueAsDate=t;
+ function q(){var g=+gu.value,n=+ni.value,price=rate*Math.max(g,2)*n;
+  document.getElementById('qp').textContent='¥'+price.toLocaleString('en-US');
+  document.getElementById('qs').textContent=g+(g>1?' guests':' guest')+' · '+n+(n>1?' nights':' night')+' · dinner & breakfast';}
+ [ni,gu].forEach(function(e){e.onchange=q});q();
+ var ax=document.querySelector('.axis');for(var h=0;h<24;h++){var s=document.createElement('span');s.textContent=h;ax.appendChild(s)}
+ var now=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Tokyo"}));var nh=now.getHours()+now.getMinutes()/60;
+ document.querySelectorAll('.track').forEach(function(tr){
+  tr.dataset.s.split('|').forEach(function(p){var a=p.split(','),seg=document.createElement('i');seg.className='seg'+(tr.dataset.p?' p':'');seg.style.left=(a[0]/24*100)+'%';seg.style.width=((a[1]-a[0])/24*100)+'%';tr.appendChild(seg)});
+  var l=document.createElement('i');l.className='now';l.style.left=(nh/24*100)+'%';tr.appendChild(l);});
+})();
+</script>
+</body>
+</html>

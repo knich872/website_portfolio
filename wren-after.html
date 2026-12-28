@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wren Family Clinic · Family doctor in Futako-Tamagawa</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lexend@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lexend@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lexend@5/700.css">
+<style>
+:root{--teal:#0E4D4F;--teal2:#16696B;--sage:#DDE8DF;--sun:#F2C14E;--paper:#FBFCFC;--ink:#12312F;--soft:#4F6664;--line:#D5E0DD}
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.6 Lexend,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.logo small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+nav{display:flex;gap:22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+.hd-r{display:flex;gap:10px;align-items:center}
+.lang{font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:500;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--teal);color:#fff}
+.btn.s{background:var(--sage);color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;padding:40px 0 64px;align-items:start}
+h1{font-size:clamp(34px,4.6vw,54px);line-height:1.08;font-weight:500;letter-spacing:-.02em;max-width:17ch}
+.hero .lede{color:var(--soft);font-size:18px;margin:16px 0 26px;max-width:46ch}
+.ask{font-weight:500;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:inherit;font-size:15.5px;font-weight:500;padding:11px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.result{margin-top:18px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:20px 22px;min-height:132px}
+.result h2{font-size:19px;font-weight:500;margin-bottom:4px}
+.result p{color:var(--soft);font-size:15.5px}
+.result .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.today{background:var(--teal);color:#fff;border-radius:20px;padding:26px}
+.st{display:flex;align-items:center;gap:10px;font-weight:500;font-size:19px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 5px #F2C14E33}
+.today.closed .dot{background:#8FB1AF;box-shadow:none}
+.today dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:20px 0;font-size:15.5px}
+.today dt{opacity:.7}
+.today .btn{width:100%;justify-content:center;background:var(--sun);color:var(--ink)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2.t{font-size:clamp(28px,3.4vw,38px);font-weight:500;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--soft);max-width:58ch;margin-bottom:30px}
+.first{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:f}
+.first li{counter-increment:f;font-size:15.5px;color:var(--soft)}
+.first li::before{content:counter(f);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sage);color:var(--ink);font-weight:700;margin-bottom:14px}
+.first b{display:block;color:var(--ink);font-size:17px;font-weight:500;margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{padding:11px 6px;border-bottom:1px solid var(--line);text-align:center}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:500;color:var(--soft)}
+.y{color:var(--teal2);font-weight:700}
+.n{color:#A7B8B5}
+.fees div{background:var(--sage);border-radius:14px;padding:20px 22px;margin-bottom:12px}
+.fees h3{font-size:17px;font-weight:500;margin-bottom:4px}
+.fees p{font-size:15.5px;color:var(--soft)}
+.doc{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:start}
+.pt{aspect-ratio:1;border-radius:50%;background:var(--sage);display:grid;place-items:center;color:var(--soft);font-size:13px;text-align:center}
+footer{background:var(--ink);color:#C5D3D1;padding:44px 0 110px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+footer h3{color:#fff;font-size:16px;font-weight:500;margin-bottom:6px}
+.note{font-size:13px;opacity:.7;margin-top:24px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:none;grid-template-columns:1fr 1fr;z-index:5}
+.bar a{padding:14px;text-align:center;font-weight:500;text-decoration:none;background:#fff;border-top:1px solid var(--line)}
+.bar a+a{background:var(--teal);color:#fff}
+@media(max-width:900px){
+ th,td{padding:10px 3px;font-size:13.5px}
+ .hero,.two,.doc,footer .cols{grid-template-columns:1fr}
+ .first{grid-template-columns:1fr 1fr}
+ nav{display:none}
+ .bar{display:grid}
+ .pt{max-width:160px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#DDE8DF"/><path d="M9 23c5-9 14-12 22-8-3 1-5 3-6 6 4 0 6 2 7 4-8 3-17 3-23-2z" fill="#0E4D4F"/><circle cx="26" cy="16" r="1.4" fill="#F2C14E"/></svg><span>Wren Family Clinic<small>Futako-Tamagawa · Internal medicine &amp; pediatrics</small></span></a>
+ <nav aria-label="Main"><a href="#first">First visit</a><a href="#hours">Hours</a><a href="#fees">Fees</a><a href="#doctor">Doctor</a></nav>
+ <div class="hd-r"><a class="lang" href="#" lang="ja">日本語</a><a class="btn p" href="#">Book in English</a></div>
+</header>
+
+<div class="hero">
+ <div>
+  <h1>A family doctor who speaks your language, by Futako-Tamagawa Station.</h1>
+  <p class="lede">Care for adults and children in English and Japanese. Book online in under a minute. We accept Japanese health insurance and give English receipts for private insurers.</p>
+  <p class="ask" id="ask">What do you need today?</p>
+  <div class="chips" role="group" aria-labelledby="ask">
+   <button class="chip" aria-pressed="true" data-k="sick">I feel unwell</button>
+   <button class="chip" aria-pressed="false" data-k="kid">My child is sick</button>
+   <button class="chip" aria-pressed="false" data-k="vax">A vaccination</button>
+   <button class="chip" aria-pressed="false" data-k="check">A health check</button>
+   <button class="chip" aria-pressed="false" data-k="cert">A medical certificate</button>
+  </div>
+  <div class="result" aria-live="polite" id="res"></div>
+ </div>
+ <aside class="today" id="today" aria-label="Today at the clinic">
+  <p class="st"><span class="dot"></span><span id="stt">Checking today's hours…</span></p>
+  <dl>
+   <dt>Today</dt><dd id="th">—</dd>
+   <dt>Phone</dt><dd><a href="tel:+81300002468">03-0000-2468</a> (English &amp; 日本語)</dd>
+   <dt>Address</dt><dd>3F, Tamagawa 3-chome, Setagaya. 2 minutes from the station's west exit.</dd>
+  </dl>
+  <a class="btn" href="#">See open times and book</a>
+ </aside>
+</div>
+</div>
+
+<section id="first"><div class="wrap">
+ <h2 class="t">Your first visit</h2>
+ <p class="sub">What happens, in order.</p>
+ <ol class="first">
+  <li><b>Book online</b>Pick a time. You'll get a confirmation email in English with a map.</li>
+  <li><b>Fill in the form</b>Answer the health questions on your phone before you arrive, in English.</li>
+  <li><b>Bring your cards</b>Residence card and health insurance card. For children, the Maternal and Child Health Handbook.</li>
+  <li><b>Pay and go</b>Cash, card or IC card. Ask for an English receipt if you claim from private insurance.</li>
+ </ol>
+</div></section>
+
+<section id="hours"><div class="wrap two">
+ <div>
+  <h2 class="t">Hours</h2>
+  <p class="sub">One timetable, the same on Google and our booking page.</p>
+  <div style="overflow-x:auto"><table>
+   <thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">9:00–12:30</th><td class="y">Open</td><td class="y">Open</td><td class="y">Open</td><td class="y">Open</td><td class="y">Open</td><td class="y">Open</td></tr>
+    <tr><th scope="row">14:30–18:00</th><td class="y">Open</td><td class="y">Open</td><td class="n">Closed</td><td class="y">Open</td><td class="y">Open</td><td class="n">Closed</td></tr>
+   </tbody>
+  </table></div>
+  <p class="sub" style="margin-top:12px;font-size:15px">Closed Sundays and national holidays.</p>
+ </div>
+ <div class="fees" id="fees">
+  <h2 class="t">Fees and insurance</h2>
+  <div><h3>Japanese health insurance</h3><p>You pay your share, usually 30%. A first visit for a cold is typically ¥1,500–3,000.</p></div>
+  <div><h3>Private or travel insurance</h3><p>Pay at the clinic, then claim with our English receipt and medical report (¥3,300).</p></div>
+  <div><h3>Vaccinations and health checks</h3><p>Fixed prices, listed on each service page.</p></div>
+ </div>
+</div></section>
+
+<section id="doctor"><div class="wrap doc">
+ <div class="pt">Doctor's photo</div>
+ <div>
+  <h2 class="t">Dr. Aya Mori</h2>
+  <p class="sub" style="margin-bottom:12px">Director. Board-certified in internal medicine. Trained in family medicine in Seattle, and raising two kids in Setagaya.</p>
+  <p class="sub">"Most of my patients are juggling two languages and two healthcare systems. My job is to make the Japanese one feel simple."</p>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="cols">
+  <div><h3>Wren Family Clinic</h3><p>3F, Tamagawa 3-chome<br>Setagaya, Tokyo</p></div>
+  <div><h3>Contact</h3><p>03-0000-2468<br>English and Japanese</p></div>
+  <div><h3>After hours</h3><p>For urgent help at night, call #7119 (Tokyo emergency advice line). For emergencies, call 119.</p></div>
+ </div>
+ <p class="note">Portfolio concept. Wren Family Clinic and Dr. Aya Mori are fictional, created to show a redesign.</p>
+</div></footer>
+<nav class="bar" aria-label="Quick actions"><a href="tel:+81300002468">Call</a><a href="#">Book in English</a></nav>
+<script>
+(function(){
+ var R={sick:["Book a general consultation","Fever, cough, stomach trouble or anything that feels wrong. If you have a fever, choose the fever slot so we can seat you separately.","Book a consultation"],
+ kid:["Book a pediatric visit","We see children of all ages. Bring the Maternal and Child Health Handbook. Setagaya's child medical subsidy usually covers the cost.","Book for my child"],
+ vax:["Book a vaccination","Flu, travel and routine vaccines for adults and children. Prices are fixed and shown before you book.","See vaccines and prices"],
+ check:["Book a health check","Company and visa health checks, with results in English. Allow about 45 minutes.","See health checks"],
+ cert:["Request a medical certificate","For work, school or visas. Most are ready the same day. Book a short visit, or call if you already saw us.","Book a short visit"]};
+ var res=document.getElementById('res');
+ function show(k){var r=R[k];res.innerHTML='<h2>'+r[0]+'</h2><p>'+r[1]+'</p><div class="acts"><a class="btn p" href="#">'+r[2]+'</a><a class="btn s" href="tel:+81300002468">Call instead</a></div>'}
+ document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});c.setAttribute('aria-pressed','true');show(c.dataset.k)}});
+ show('sick');
+ var H={1:[[540,750],[870,1080]],2:[[540,750],[870,1080]],3:[[540,750]],4:[[540,750],[870,1080]],5:[[540,750],[870,1080]],6:[[540,750]],0:[]};
+ var n=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Tokyo"})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+ function f(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+ var s=H[d]||[];document.getElementById('th').textContent=s.length?s.map(function(a){return f(a[0])+'–'+f(a[1])}).join(', '):'Closed';
+ var msg,open=false;s.forEach(function(a){if(m>=a[0]&&m<a[1]){open=true;msg='Open now, until '+f(a[1])}});
+ if(!open){var nx=s.filter(function(a){return a[0]>m})[0];msg=nx?'Opens today at '+f(nx[0]):'Closed now. Book online for the next opening.';document.getElementById('today').classList.add('closed')}
+ document.getElementById('stt').textContent=msg;
+})();
+</script>
+</body>
+</html>
